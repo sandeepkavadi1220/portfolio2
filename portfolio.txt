@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandeep Kavadi | Portfolio</title>
+<style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f8f8f8;}
+    header {background:#222; color:white; padding:40px; text-align:center;}
+    section {padding:40px; max-width:1100px; margin:auto;}
+    h2 {color:#333; border-bottom:2px solid #ddd; padding-bottom:6px;}
+    .skills, .projects, .achievements {margin-top:20px;}
+    .card {background:white; padding:20px; margin:15px 0; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1);}
+    footer {background:#222; color:white; text-align:center; padding:15px; margin-top:40px;}
+    .contact a {color:#0077ff; text-decoration:none;}
+    @media(max-width:600px){section{padding:20px;}}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>SANDEEP KAVADI</h1>
+    <p>Cyber Security | AI | CSE Student</p>
+    <p>📞 +91 9032863036 | 📧 <a href="mailto:kavadisandeep09@gmail.com" style="color:#00c8ff;">kavadisandeep09@gmail.com</a></p>
+</header>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <strong>Geethanjali College of Engineering and Technology</strong> (2022–2026) <br>
+        B.Tech CSE (Cyber Security) | CGPA: 6.0 | Hyderabad, Telangana
+    </div>
+    <div class="card">
+        <strong>Sri Chaithanya Junior Kalasala</strong> (2020–2022) <br>
+        Class XII | 68% | Hyderabad, Telangana
+    </div>
+    <div class="card">
+        <strong>Telangana Model School</strong> (2020) <br>
+        Class X | 9.2 GPA | Rampur, Telangana
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card skills">
+        <strong>Languages:</strong> C, Java, Basic JavaScript, HTML, Basics Python, SQL, MySQL <br>
+        <strong>Tools/Tech:</strong> MySQL, Wireshark (Basics), Linux <br>
+        <strong>Coursework:</strong> DSA, OOP, DBMS, OS, Computer Networks
+    </div>
+</section>
+
+<section id="internships">
+    <h2>Internships</h2>
+
+    <div class="card">
+        <strong>Cybersecurity Intern</strong> (Apr 2024 – Jun 2024) <br><br>
+        - Focused on network security, threat identification & cybersecurity tools.<br>
+        - Analysed vulnerabilities & applied countermeasures in virtual environments.
+    </div>
+
+    <div class="card">
+        <strong>AI Intern</strong> (May 2025 – Jun 2025) <br><br>
+        - Worked with ML model training & preprocessing.<br>
+        - Hands-on experience with AI workflows & data-driven problem solving.
+    </div>
+
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card projects">
+        <strong>Deepfake AI Audio Detection System</strong> (Jul – Sep 2025) <br><br>
+        - Detects synthetic (deepfake) voice audio using deep learning.<br>
+        - Uses Explainable AI (XAI) for model transparency.
+    </div>
+
+    <div class="card projects">
+        <strong>Digital Evidence Validator Web App</strong> (Oct 2025 – Present) <br><br>
+        - AI-powered tamper detection with real-time alerts.<br>
+        - Includes chain-of-custody tracking for forensic compliance.
+    </div>
+</section>
+
+<section id="achievements">
+    <h2>Achievements & Certifications</h2>
+    <div class="card achievements">
+        - Oracle Java Programming Certificate<br>
+        - Cisco Python Programming Certificate<br>
+        - Cisco Introduction to Cyber Security<br>
+        - SkillUp Blockchain Developer Training
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 — Portfolio | Designed by Sandeep
+</footer>
+
+</body>
+</html>
